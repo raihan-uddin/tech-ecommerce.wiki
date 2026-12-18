@@ -17,7 +17,7 @@ How to run the shop day to day: plain steps, no code.
 How the code is built, tested and shipped. The `docs/` folder in the repository is the source of truth; these pages orient you and link to it.
 
 - [[Dev Architecture]] · [[Dev Repository Layout]] · [[Dev Local Setup]]
-- [[Dev Clients and Themes]] · [[Dev Admin Extensions RBAC and Audit]]
+- [[Dev Clients and Themes]] · [[Dev Admin Extensions RBAC and Audit]] · [[Dev Theme Drafts Versions and Preview]]
 - [[Dev Testing and CI]] · [[Dev Release and Deploy]] · [[Dev Workflow and Conventions]] · [[Dev Gotchas]]
 
 ---

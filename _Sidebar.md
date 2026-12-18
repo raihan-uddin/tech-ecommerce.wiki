@@ -45,6 +45,7 @@
 - [[Dev Local Setup]]
 - [[Dev Clients and Themes]]
 - [[Dev Admin Extensions RBAC and Audit]]
+- [[Dev Theme Drafts Versions and Preview]]
 - [[Dev Testing and CI]]
 - [[Dev Release and Deploy]]
 - [[Dev Workflow and Conventions]]
