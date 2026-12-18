@@ -1,8 +1,8 @@
 # Admin Theme and Layout
 
-How the shop looks: colours, logos, the home page hero and a few on/off features. You can work on a **draft**, look at it on the real shop, and only then **publish**. Every publish is saved as a **version** you can roll back to. Nothing changes for shoppers until you publish.
+How the shop looks: colours, logos, the header, the home page layout and hero, the sign-in page, the heading font, and a few on/off features. You can work on a **draft**, look at it on the real shop, and only then **publish**. Every publish is saved as a **version** you can roll back to. Nothing changes for shoppers until you publish.
 
-**Where:** Settings, "Theme & layout". (Available since release v0.18.0; logos and preview since v0.19.0.)
+**Where:** Settings, "Theme & layout". (Available since release v0.18.0. Logos and preview since v0.19.0. Header, home layout, sign-in style and heading font since v0.20.0. Square icon, checkout logo and logos on the preview card since v0.21.0.)
 
 ## Who can do what
 
@@ -18,10 +18,35 @@ How the shop looks: colours, logos, the home page hero and a few on/off features
 
 ## What you can change
 
-- **Colours:** one of the designed palettes (cards show primary, header, buy buttons and highlight). Every palette is checked for readable text (WCAG AA) before it can appear.
-- **Home page hero:** version A (slider and side banners), B (photo and search with shortcuts) or C (one offer as a large photo card). The offers and banners are edited in [[Admin Home Banners]].
+- **Colours:** one of the designed palettes (cards show primary, header, buy buttons and highlight). Every palette is checked for readable text (WCAG AA) before it can appear. A page carries only the colours of the palette in use.
+- **Header (desktop):** **V2** (default: the menu bar with one drop-down per category) or **V1** (a dark top strip, a white main bar, and a brand-colour bar with a **Browse categories** button that opens a list of categories with their links). Both use the same menu data. Phones keep the same header either way.
+- **Home layout:** see "Home layout" below.
+- **Home page hero:** version A (slider and side banners), B (photo and search with shortcuts) or C (one offer as a large photo card). The offers and banners are edited in [[Admin Home Banners]]. Layout C replaces the hero with tiles.
+- **Sign-in page style:** **C In-site** (default), **A Classic** (dark brand panel first, the form in a card beside it) or **B Modern split** (photo panel first, the form without a card). A and B keep the shop's header and footer.
+- **Heading font:** **Inter** (default, the body font), **Poppins** or **Montserrat**, for page and section headings. Body text stays Inter. Bangla and the ৳ sign always use Hind Siliguri. Only the chosen font is downloaded.
 - **Features:** switches for **Package Builder** ([[Admin Builder Rules]]), **Installation service** and **Dark mode for shoppers**.
 - **Logos:** see below.
+
+Only designs that exist in Figma can be chosen. Card style and corner radius are not options.
+
+## Home layout
+
+| Layout | What the home page shows |
+|---|---|
+| **A Classic** (default) | The hero, the category icon strip, the trust row, the flash deal and the promo banners, as before |
+| **B Editorial** | Five large photo category tiles under the hero. No trust row, no flash deal, no promo banners |
+| **C Deals-first** | A **sale bar** above the header, the flash deal first, then **three compact tiles instead of the hero** (made from the first three hero slides in [[Admin Home Banners]]: title, button link and photo) |
+
+**The sale bar (layout C)** shows only what is really running. Nothing new to fill in:
+
+1. The live **campaign** that ends first ([[Admin Campaign Pages]]): its title, its end time and a link to its page.
+2. Otherwise the live **flash deal**: "Flash Deals", its end time and a link to the deals page.
+3. With either one, the first **public coupon** is added ("Use code X — ৳Y off").
+4. A coupon on its own links to the offers page.
+5. Nothing running means no bar.
+
+- The bar hides itself at the end time, even in a tab left open. The coupon line also hides at the coupon's own end.
+- While layout C is published, the bar is on **every page**, not only the home page.
 
 ## The draft workflow
 
@@ -52,23 +77,26 @@ The **Versions** section lists the last **20** publishes, newest first: number, 
 - A bar at the top says "Preview of an unpublished theme. Only you can see it." Press **Exit preview** to leave. Closing the tab does not end it; Exit preview or the 30 minutes do.
 - Preview pages are never stored for other people and never appear in Google.
 - If you lose theme access (role changed or account switched off), your preview stops at once.
-- The Package Builder switch is not previewed fully: builder pages still follow the live setting.
+- If the draft switches the **Package Builder** on, the builder works in your preview (only for you); shoppers still follow the live setting.
+- A preview **does not change the icons** (browser tab, app icon). Browsers keep icons for a long time, so they change only when you publish.
 
 ## Logos
 
-Three logo slots, as in the design:
+Four logo slots, as in the design:
 
 | Slot | Used for |
 |---|---|
-| **Header (light)** | Header bar on the normal look |
-| **Header (dark)** | Header in dark mode and on dark headers |
+| **Header (light)** | Header bar on the normal look, and the checkout header |
+| **Header (dark)** | Header in dark mode and on dark headers, and the checkout header |
 | **Footer** | The footer. If empty, the dark header logo is used |
+| **Square icon** | Browser tab icon (favicon), the phone home-screen icon and the installed-app icons |
 
 - File types: **PNG, WebP or JPEG**, up to **2 MB**, at most 4096 pixels on a side. **SVG is not accepted.**
-- Logos are fitted into a 200 x 48 space. An empty slot keeps the shop's built-in logo.
+- The **square icon** must be square and at least **512 x 512** pixels. It is drawn as the tab icon, the Apple home-screen icon and the app icons, and is used only once **published** (not in a preview). Browsers fetch the new icon after a publish, but some keep an old tab icon until the tab is reopened.
+- Logos are fitted into a 200 x 48 space. An empty slot keeps the shop's built-in logo or icon.
+- The **checkout** header uses the uploaded logos too.
 - Uploaded logos are saved in the [[Admin Media Library]] (tag "logo") and travel with the draft, publish, versions and roll back like the rest of the theme.
-- Not yet: the small square icon (browser tab and app icons) and the checkout header logo still use the built-in ones.
-- The little preview on the screen shows colours only, not logos. Use **Preview draft** to see logos.
+- The small preview card on the screen shows the palette with the uploaded **square icon** and **dark header logo**. Use **Preview draft** to see everything on the real shop.
 
 ## Social share image
 
@@ -81,5 +109,7 @@ Saving and discarding a draft, publishing, rolling back, previewing and uploadin
 ## Gotchas
 
 - Publish asks "Publish to the live shop?" and needs a note.
+- Layout C with nothing on sale (no live campaign, flash deal or public coupon) shows no sale bar and no flash deal; the page starts with the tiles.
+- Not yet switchable: compare, wishlist, reviews, questions, notify me, request a product, price alerts, PC builder, store pickup, the Bangla site and the "Powered by" credit. Each one has its own planned switch.
 - A preview that shows the live look on some pages is a shop cache problem, not yours; ask the developer (see [[Dev Theme Drafts Versions and Preview]]).
 - Developers: [[Dev Theme Drafts Versions and Preview]].
