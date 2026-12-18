@@ -81,5 +81,5 @@ Saving and discarding a draft, publishing, rolling back, previewing and uploadin
 ## Gotchas
 
 - Publish asks "Publish to the live shop?" and needs a note.
-- A preview that shows the live look on some pages is a shop cache problem, not yours; see [[Staff Troubleshooting]] or ask the developer.
+- A preview that shows the live look on some pages is a shop cache problem, not yours; ask the developer (see [[Dev Theme Drafts Versions and Preview]]).
 - Developers: [[Dev Theme Drafts Versions and Preview]].
