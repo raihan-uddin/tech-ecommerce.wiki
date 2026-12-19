@@ -24,7 +24,7 @@ How the shop looks: colours, logos, the header, the home page layout and hero, t
 - **Home page hero:** version A (slider and side banners), B (photo and search with shortcuts) or C (one offer as a large photo card). The offers and banners are edited in [[Admin Home Banners]]. Layout C replaces the hero with tiles.
 - **Sign-in page style:** **C In-site** (default), **A Classic** (dark brand panel first, the form in a card beside it) or **B Modern split** (photo panel first, the form without a card). A and B keep the shop's header and footer.
 - **Heading font:** **Inter** (default, the body font), **Poppins** or **Montserrat**, for page and section headings. Body text stays Inter. Bangla and the ৳ sign always use Hind Siliguri. Only the chosen font is downloaded.
-- **Features:** switches for **Package Builder** ([[Admin Builder Rules]]), **Installation service**, **Dark mode for shoppers** and the **Bangla site** (see below).
+- **Features:** switches for **Package Builder** ([[Admin Builder Rules]]), **Installation service**, **Dark mode for shoppers**, the **Bangla site** (see below), and **Wishlist**, **Compare products**, **Product reviews** and **Product questions & answers** (see "Shop features you can switch off").
 - **Logos:** see below.
 
 Only designs that exist in Figma can be chosen. Card style and corner radius are not options.
@@ -62,6 +62,21 @@ When it is **off**:
 - Emails (back in stock, price drop, password reset) link to the English page.
 
 Turn it on again and everything returns. A draft that turns it off can be previewed: in your preview the switch is gone; shoppers still see the live shop.
+
+## Shop features you can switch off
+
+These four are **on** by default, as the shop has always been. A theme published before the switches existed keeps them on. (Added with issues 1426–1429, in the release after v0.21.0.)
+
+| Switch | When it is off |
+|---|---|
+| **Wishlist** | No heart in the header, on product cards or on product pages; no Wishlist in the account menu; the account's wishlist page is closed (page not found). Every saved item is kept and comes back when you turn it on. |
+| **Compare products** | No compare icon in the header, no Compare buttons on cards and product pages (also "+ Compare" in the similar-products list); the compare page is closed. Your "X vs Y" comparison pages stay. |
+| **Product reviews** | No star rating under the product name, no Reviews tab, and no rating in what search engines read (the stars in Google results go away). The compare page has no rating row. Reviews are kept, and staff can still approve and reply in [[Admin Reviews and Questions]]. |
+| **Product questions & answers** | No Questions tab and no question count on product pages; shoppers cannot ask. Questions and answers are kept, and staff can still answer them. |
+
+The shop's own system refuses these features too while they are off, not only the pages. A draft that turns one off can be previewed like any other change.
+
+**Notify me** (back-in-stock emails) is switched in **Settings → Business & legal → Stock**, not here. Off: no Notify me on product pages, cards or the package builder, no alerts page in the account, and no back-in-stock emails are sent. Sign-ups already made are kept and their emails go out once it is on again.
 
 ## The draft workflow
 
@@ -125,6 +140,6 @@ Saving and discarding a draft, publishing, rolling back, previewing and uploadin
 
 - Publish asks "Publish to the live shop?" and needs a note.
 - Layout C with nothing on sale (no live campaign, flash deal or public coupon) shows no sale bar and no flash deal; the page starts with the tiles.
-- Not yet switchable: compare, wishlist, reviews, questions, notify me, request a product, price alerts, PC builder, store pickup and the "Powered by" credit. Each one has its own planned switch.
+- Not yet switchable here: request a product, price alerts, PC builder, store pickup and the "Powered by" credit. Each one has its own planned switch. Notify me is in Business & legal (above).
 - A preview that shows the live look on some pages is a shop cache problem, not yours; ask the developer (see [[Dev Theme Drafts Versions and Preview]]).
 - Developers: [[Dev Theme Drafts Versions and Preview]].
