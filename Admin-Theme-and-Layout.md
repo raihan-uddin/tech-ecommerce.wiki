@@ -24,7 +24,7 @@ How the shop looks: colours, logos, the header, the home page layout and hero, t
 - **Home page hero:** version A (slider and side banners), B (photo and search with shortcuts) or C (one offer as a large photo card). The offers and banners are edited in [[Admin Home Banners]]. Layout C replaces the hero with tiles.
 - **Sign-in page style:** **C In-site** (default), **A Classic** (dark brand panel first, the form in a card beside it) or **B Modern split** (photo panel first, the form without a card). A and B keep the shop's header and footer.
 - **Heading font:** **Inter** (default, the body font), **Poppins** or **Montserrat**, for page and section headings. Body text stays Inter. Bangla and the ৳ sign always use Hind Siliguri. Only the chosen font is downloaded.
-- **Features:** switches for **Package Builder** ([[Admin Builder Rules]]), **Installation service** and **Dark mode for shoppers**.
+- **Features:** switches for **Package Builder** ([[Admin Builder Rules]]), **Installation service**, **Dark mode for shoppers** and the **Bangla site** (see below).
 - **Logos:** see below.
 
 Only designs that exist in Figma can be chosen. Card style and corner radius are not options.
@@ -47,6 +47,21 @@ Only designs that exist in Figma can be chosen. Card style and corner radius are
 
 - The bar hides itself at the end time, even in a tab left open. The coupon line also hides at the coupon's own end.
 - While layout C is published, the bar is on **every page**, not only the home page.
+
+## Bangla site (/bn)
+
+The **Bangla site (/bn)** switch is **on** by default: the shop has a Bangla version at `/bn` and a language switch (EN | বাং). (Added with issue 1435, in the release after v0.21.0.)
+
+**This is a long-term decision, not a quick test.** Turning it off removes the Bangla pages from Google; after turning it back on, Google can take **weeks** to list them again. The screen shows this warning under the switch and asks you to confirm before you save, publish or roll back a change to it.
+
+When it is **off**:
+
+- No language switch in the header or the phone menu. The admin stays in English and বাংলা.
+- Any `/bn` address sends the visitor to the same page in English (a temporary redirect, so the Bangla pages can come back later).
+- Search engines get the English pages only: no Bangla links in the page code or the sitemap. English addresses do not change.
+- Emails (back in stock, price drop, password reset) link to the English page.
+
+Turn it on again and everything returns. A draft that turns it off can be previewed: in your preview the switch is gone; shoppers still see the live shop.
 
 ## The draft workflow
 
@@ -110,6 +125,6 @@ Saving and discarding a draft, publishing, rolling back, previewing and uploadin
 
 - Publish asks "Publish to the live shop?" and needs a note.
 - Layout C with nothing on sale (no live campaign, flash deal or public coupon) shows no sale bar and no flash deal; the page starts with the tiles.
-- Not yet switchable: compare, wishlist, reviews, questions, notify me, request a product, price alerts, PC builder, store pickup, the Bangla site and the "Powered by" credit. Each one has its own planned switch.
+- Not yet switchable: compare, wishlist, reviews, questions, notify me, request a product, price alerts, PC builder, store pickup and the "Powered by" credit. Each one has its own planned switch.
 - A preview that shows the live look on some pages is a shop cache problem, not yours; ask the developer (see [[Dev Theme Drafts Versions and Preview]]).
 - Developers: [[Dev Theme Drafts Versions and Preview]].
