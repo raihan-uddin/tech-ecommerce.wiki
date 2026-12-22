@@ -24,7 +24,7 @@ How the shop looks: colours, logos, the header, the home page layout and hero, t
 - **Home page hero:** version A (slider and side banners), B (photo and search with shortcuts) or C (one offer as a large photo card). The offers and banners are edited in [[Admin Home Banners]]. Layout C replaces the hero with tiles.
 - **Sign-in page style:** **C In-site** (default), **A Classic** (dark brand panel first, the form in a card beside it) or **B Modern split** (photo panel first, the form without a card). A and B keep the shop's header and footer.
 - **Heading font:** **Inter** (default, the body font), **Poppins** or **Montserrat**, for page and section headings. Body text stays Inter. Bangla and the ৳ sign always use Hind Siliguri. Only the chosen font is downloaded.
-- **Features:** switches for **Package Builder** ([[Admin Builder Rules]]), **Installation service**, **Dark mode for shoppers**, the **Bangla site** (see below), and **Wishlist**, **Compare products**, **Product reviews** and **Product questions & answers** (see "Shop features you can switch off").
+- **Features:** switches for **Package Builder** ([[Admin Builder Rules]]), **Installation service**, **Dark mode for shoppers**, the **Bangla site** (see below), and **Wishlist**, **Compare products**, **Product reviews**, **Product questions & answers** and **Store pickup** (see "Shop features you can switch off").
 - **Logos:** see below.
 
 Only designs that exist in Figma can be chosen. Card style and corner radius are not options.
@@ -65,7 +65,7 @@ Turn it on again and everything returns. A draft that turns it off can be previe
 
 ## Shop features you can switch off
 
-These four are **on** by default, as the shop has always been. A theme published before the switches existed keeps them on. (Added with issues 1426–1429, in the release after v0.21.0.)
+These five are **on** by default, as the shop has always been. A theme published before the switches existed keeps them on. (Wishlist, compare, reviews and Q&A: issues 1426–1429, in the release after v0.21.0. Store pickup: issue 1434, v0.25.0.)
 
 | Switch | When it is off |
 |---|---|
@@ -73,6 +73,7 @@ These four are **on** by default, as the shop has always been. A theme published
 | **Compare products** | No compare icon in the header, no Compare buttons on cards and product pages (also "+ Compare" in the similar-products list); the compare page is closed. Your "X vs Y" comparison pages stay. |
 | **Product reviews** | No star rating under the product name, no Reviews tab, and no rating in what search engines read (the stars in Google results go away). The compare page has no rating row. Reviews are kept, and staff can still approve and reply in [[Admin Reviews and Questions]]. |
 | **Product questions & answers** | No Questions tab and no question count on product pages; shoppers cannot ask. Questions and answers are kept, and staff can still answer them. |
+| **Store pickup** | Checkout offers home delivery only: no Store Pickup option and no Pay at showroom. No pickup line in the product page's delivery card and no Pay at showroom mark in the footer. A shopper who is at checkout when you switch it off is asked to choose home delivery. Orders already placed for pickup are not changed, and the showroom page stays. |
 
 The shop's own system refuses these features too while they are off, not only the pages. A draft that turns one off can be previewed like any other change.
 
@@ -140,6 +141,7 @@ Saving and discarding a draft, publishing, rolling back, previewing and uploadin
 
 - Publish asks "Publish to the live shop?" and needs a note.
 - Layout C with nothing on sale (no live campaign, flash deal or public coupon) shows no sale bar and no flash deal; the page starts with the tiles.
-- Not yet switchable here: request a product, price alerts, PC builder, store pickup and the "Powered by" credit. Each one has its own planned switch. Notify me is in Business & legal (above).
+- Not switchable here: "Request this product" and price alerts follow their switches in Business & legal → Stock (price alerts go with Notify me). The PC builder gets a switch when the PC builder exists. There is no "Powered by" credit to switch.
+- Store pickup off does not change your info pages: the Delivery, FAQ and How to buy pages still describe pickup until you edit them in the content admin.
 - A preview that shows the live look on some pages is a shop cache problem, not yours; ask the developer (see [[Dev Theme Drafts Versions and Preview]]).
 - Developers: [[Dev Theme Drafts Versions and Preview]].
